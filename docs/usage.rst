@@ -242,7 +242,7 @@ Because a feature (eg a Building) can contain several geometries and children (e
 ``geom=0`` tells you that it's the first geometry in the list of geometries (if CityJSON is used), and similarly ``solid=1`` would indicate the second solid in a MultiSolid, ``shell=1`` would indicate that the 2nd shell in the Solid has an issue, and ``face=13`` would mean the 14th surface listed in the primitive has an issue.
 A 0-based system is used for reporting. 
 
-You can navigate this report with a JSON browser (eg drag it into an empty window in Firefox) or by loading it to the `val3dity report browser <http://geovalidation.bk.tudelft.nl/val3dity/browser/>`_:
+You can navigate this report with a JSON browser (eg drag it into an empty window in Firefox) or by loading it to the `val3dity report browser <https://tudelft3d.github.io/val3dity/>`_:
 
 .. image:: _static/report1.png
    :width: 49%
@@ -322,7 +322,7 @@ Helps to detect small folds in a surface. ``--planarity_n_tol`` refers to the no
 
 ``-r, --report``
 ****************
-|  Outputs the validation report to the file given. The report is in JSON file format, and can be used to produce nice reports automatically or to extract statistics. Use `val3dity report browser <http://geovalidation.bk.tudelft.nl/val3dity/browser/>`_ with your report.
+|  Outputs the validation report to the file given. The report is in JSON file format, and can be used to produce nice reports automatically or to extract statistics. Use `val3dity report browser <https://tudelft3d.github.io/val3dity/>`_ with your report.
 
 ----
 

@@ -96,7 +96,7 @@ public:
     std::cout << "\tval3dity input.city.json --report /home/elvis/temp/myreport.json" << std::endl;
     std::cout << "\t\tValidate each 3D primitive in input.city.json (CityJSON file)" << std::endl;
     std::cout << "\t\tand output a detailed JSON report '/home/elvis/temp/myreport.json';" << std::endl;
-    std::cout << "\t\tbrowse that report at http://geovalidation.bk.tudelft.nl/val3dity/browser/" << std::endl;
+    std::cout << "\t\tbrowse that report at https://tudelft3d.github.io/val3dity/" << std::endl;
 
     std::cout << "\tcat myfile.city.jsonl | val3dity stdin" << std::endl;
     std::cout << "\t\tStream the CityJSONSeq file to stdout and validate it line-by-line" << std::endl;
@@ -766,7 +766,7 @@ void write_report_json(json& jr, std::string report)
   o << jr.dump(2) << std::endl;                                
   std::cout << "Validation report saved to " << boost::filesystem::canonical(outpath) << std::endl;
   std::cout << "Browse its content:" << std::endl;
-  std::cout << "==>http://geovalidation.bk.tudelft.nl/val3dity/browser/\n" << std::endl;
+  std::cout << "==>https://tudelft3d.github.io/val3dity/\n" << std::endl;
 }
 
 
